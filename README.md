@@ -1,8 +1,8 @@
-![DocQ - PDF 퀴즈 배틀](assets/main.png)
+
 
 # 📄🎲 DocQ — PDF 퀴즈 배틀
 
-**문서를 퀴즈로, 학습을 게임처럼**
+![DocQ - PDF 퀴즈 배틀](assets/main.png)**문서를 퀴즈로, 학습을 게임처럼**
 
 PDF를 올리면 AI가 퀴즈를 만들고, 최대 4명이 보드게임처럼 실시간으로 대결하는 서비스입니다.
 
@@ -218,7 +218,7 @@ DocQ는 *"문서를 잘 이해했는지 게임으로 확인할 수는 없을까?
 
 </details>
 
-<details>
+<details open>
 <summary>주요 기능 미리보기</summary>
 
 **메인 페이지**
